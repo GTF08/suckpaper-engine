@@ -1,0 +1,37 @@
+[package]
+name = "suckpaper_engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+suck_engine_derive = { workspace = true }
+anyhow = { workspace = true }
+
+windows-sys = { workspace = true }
+raw-window-handle = { workspace = true }
+
+
+winit = { workspace = true }
+wgpu = { workspace = true }
+
+egui = { workspace = true }
+egui-winit = { workspace = true }
+egui-wgpu = { workspace = true }
+
+glam = { workspace = true }
+
+rfd = { workspace = true }
+
+serde = { workspace = true }
+ron = { workspace = true }
+notify = { workspace = true }
+open = { workspace = true }
+
+strum = { workspace = true }
+
+env_logger = { workspace = true }
+log = { workspace = true }
+pollster = { workspace = true }
+bytemuck = { workspace = true }
+image = { workspace = true }
+tray-icon = { workspace = true }
