@@ -51,7 +51,7 @@ suck_engine/
 
 ### Build & Run
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/GTF08/suckpaper-engine
 cd suck_engine
 cargo run --release
 ```
