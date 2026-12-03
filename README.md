@@ -72,8 +72,8 @@ cargo run --release
 ---
 
 ## 🛠️ Tech Stack
-* **Graphics:** [`wgpu`](https://github.com)
-* **Editor UI:** [`egui`](https://github.com) / `eframe`
-* **Math:** [`glam`](https://github.com)
-* **Serialization:** [`serde`](https://serde.rs) + [`ron`](https://github.com)
-* **Filesystem Watching:** [`notify`](https://github.com)
+* **Graphics:** [`wgpu`]
+* **Editor UI:** [`egui`] / `eframe`
+* **Math:** [`glam`]
+* **Serialization:** [`serde`](https://serde.rs) + [`ron`]
+* **Filesystem Watching:** [`notify`]
